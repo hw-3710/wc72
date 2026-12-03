@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jylian Khoo — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0f3;--ink:#0f1b2d;--mid:#566173;--rule:#cfd4dc;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+nav .w{display:flex;flex-wrap:wrap;gap:8px 28px;padding-block:22px;font-size:14px;color:var(--mid)}
+nav a{text-decoration:none}nav a:first-child{color:var(--ink);font-weight:700;margin-right:auto}
+h1,h2,h3{letter-spacing:-.035em;line-height:1;font-weight:900}
+/* hero: name, then the four disciplines she covers */
+.hero{padding:clamp(56px,10vw,140px) 0 clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(56px,11vw,168px)}
+.hero p{margin-top:28px;font-size:clamp(20px,2.4vw,28px);color:var(--mid);max-width:30ch;line-height:1.3;letter-spacing:-.015em}
+/* results: the one bold move — impact before biography */
+.results{background:var(--ink);color:#fff;padding:clamp(48px,7vw,88px) 0}
+.results .w{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.results b{display:block;font-size:clamp(56px,6.6vw,96px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.results span{display:block;margin-top:14px;color:#aeb7c6;max-width:24ch}
+@media(max-width:760px){.results .w{grid-template-columns:1fr}}
+section{padding:clamp(64px,9vw,120px) 0;border-bottom:1px solid var(--rule)}
+h2{font-size:clamp(36px,5vw,64px);margin-bottom:clamp(32px,4vw,56px)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.skills div{background:var(--card);padding:24px;border-radius:4px}
+.skills h3{font-size:22px;letter-spacing:-.02em;margin-bottom:14px}
+.skills li{list-style:none;color:var(--mid);padding:4px 0;font-size:15px}
+@media(max-width:900px){.skills{grid-template-columns:1fr 1fr}}@media(max-width:520px){.skills{grid-template-columns:1fr}}
+.case{display:grid;grid-template-columns:5fr 4fr;gap:clamp(32px,5vw,72px);padding:clamp(40px,5vw,64px) 0;border-top:1px solid var(--rule)}
+.case:first-of-type{border-top:0;padding-top:0}
+.case>*{min-width:0}
+.case h3{font-size:clamp(36px,4.6vw,60px);margin-bottom:28px}
+.case dl{display:grid;grid-template-columns:8.5em 1fr;gap:14px 24px}
+.case dt{font-weight:700;font-size:15px;padding-top:2px}
+.case dd{color:#2b3647;max-width:52ch}
+.case .res{font-size:clamp(28px,3vw,40px);font-weight:900;letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-self:start}
+.pair figure{aspect-ratio:9/16;border-radius:4px;overflow:hidden;background:#dde1e7}
+@media(max-width:860px){.case{grid-template-columns:1fr}.case dl{grid-template-columns:1fr;gap:4px}.case dd{margin-bottom:12px}}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plan>div{background:var(--card);padding:clamp(24px,4vw,44px);border-radius:4px}
+.plan h3{font-size:clamp(48px,6vw,80px)}
+.plan p{color:var(--mid);margin:6px 0 24px}
+.plan ol{padding-left:1.4em}.plan li{padding:6px 0 6px 6px}
+@media(max-width:700px){.plan{grid-template-columns:1fr}}
+footer{padding:48px 0;color:var(--mid);font-size:14px}
+</style></head><body>
+<nav><div class="w"><a href="#top">Jylian Khoo</a><a href="#skills">Personal Skills</a><a href="#work">Work Experience</a><a href="#projects">Project Portfolio</a></div></nav>
+<header class="hero" id="top"><div class="w"><h1>Jylian Khoo</h1>
+<p>Content writing, production, campaigns and analytics, end to end.</p></div></header>
+
+<div class="results" aria-label="Results"><div class="w">
+<div><b>900K+</b><span>views on a TikTok video for MODE Aesthetics</span></div>
+<div><b>400K+</b><span>views on content for CINTRA Consultancy clients</span></div>
+<div><b>100K+</b><span>views on multiple videos for Sassy Mama Singapore</span></div>
+</div></div>
+
+<section id="work"><div class="w"><h2>Work experience</h2>
+<article class="case"><div><h3>MODE Aesthetics</h3><dl>
+<dt>Scope</dt><dd>Managed social media content, influencer collaborations and digital marketing campaigns for the aesthetics industry.</dd>
+<dt>Owned</dt><dd>Developed promotional concepts, produced short-form videos and supported Meta Ads campaigns through creative testing and performance analysis.</dd>
+<dt>Result</dt><dd class="res">Over 900K views on a TikTok video</dd></dl></div>
+<div class="pair"><figure><img src="../assets/mode-device-2.jpg" alt="MODE Aesthetics device video" loading="lazy"></figure><figure><img src="../assets/emshape.jpg" alt="Emshape body sculpting video, 6,702 views" loading="lazy"></figure></div></article>
+<article class="case"><div><h3>CINTRA Consultancy</h3><dl>
+<dt>Scope</dt><dd>Created digital content for brands including Burger King and Mediacorp Wondershop.</dd>
+<dt>Owned</dt><dd>The full creative process, from concept and scriptwriting to filming and editing, adapted to each brand’s identity and audience.</dd>
+<dt>Result</dt><dd class="res">Content achieving over 400K views</dd></dl></div>
+<div class="pair"><figure><img src="../assets/vileda.jpg" alt="Vileda spin mop video" loading="lazy"></figure><figure><img src="../assets/nuggets.jpg" alt="Burger King Millennials vs Gen Zs video" loading="lazy"></figure></div></article>
+<article class="case"><div><h3>Sassy Mama Singapore</h3><dl>
+<dt>Scope</dt><dd>Social media content covering lifestyle, family activities, events and brand collaborations.</dd>
+<dt>Owned</dt><dd>On-site filming, video editing and storytelling tailored to Singaporean audiences.</dd>
+<dt>Result</dt><dd class="res">Multiple videos exceeding 100K views</dd></dl></div>
+<div class="pair"><figure><img src="../assets/mumbojumbo.jpg" alt="Mumbo Jumbo video, 24.7K views" loading="lazy"></figure><figure><img src="../assets/grab-travel.jpg" alt="Grab travel video, 34.5K views" loading="lazy"></figure></div></article>
+</div></section>
+
+<section id="skills"><div class="w"><h2>Personal skills</h2><div class="skills">
+<div><h3>Content writing</h3><ul><li>Social media storytelling and hooks</li><li>Scriptwriting</li><li>Content calendar planning</li></ul></div>
+<div><h3>Production</h3><ul><li>End-to-end filming</li><li>Video editing</li><li>Creative direction</li><li>On-camera hosting</li></ul></div>
+<div><h3>Campaigns</h3><ul><li>Influencer collaborations</li><li>Brand campaigns</li><li>Meta Business Suite and Meta Ads</li><li>A/B testing</li></ul></div>
+<div><h3>Analytics</h3><ul><li>Reach tracking</li><li>AI-assisted performance reporting</li><li>Engagement, CTR and CPC</li><li>Content performance</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="w"><h2>Search &amp; Enquire</h2><div class="plan">
+<div><h3>SEO</h3><p>Organic</p><ol><li>Audit current Google search visibility</li><li>Identify relevant search keywords</li><li>Optimise website content for search</li><li>Publish useful, medically reviewed content</li></ol></div>
+<div><h3>SEM</h3><p>Paid</p><ol><li>Review search intent and keyword relevance</li><li>Optimise ad copy and landing pages</li><li>Track qualified enquiries and conversions</li><li>Adjust campaigns based on performance</li><li>Scale ad spend based on results</li></ol></div>
+</div></div></section>
+<footer><div class="w">Jylian Khoo</div></footer>
+</body></html>
