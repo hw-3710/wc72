@@ -131,7 +131,7 @@ ul,ol{list-style:none}
 }
 
 /* 3 ─ Wrapped: one saturated colour pair per slide, giant type, rings */
-[data-d=wrapped]{font-family:Bricolage,sans-serif;font-variation-settings:"opsz" 96;--n:var(--b);
+:is([data-d=wrapped],[data-d=w26]){font-family:Bricolage,sans-serif;font-variation-settings:"opsz" 96;--n:var(--b);
   .cover{--bg:#f037a5;--ink:#121212;--b:#cdf564}
   .skills{--bg:#cdf564;--ink:#121212}
   .numbers{--bg:#2d46b9;--ink:#fff;--b:#f037a5;--n:#cdf564}
@@ -184,6 +184,39 @@ ul,ol{list-style:none}
   .cols ol{margin-top:1rem}
   .cols li{font-size:1.9rem;font-weight:500;padding:1rem 0;border-top:.08rem solid #fff4}
   .cols li::before{color:var(--b);font-weight:800;width:1.2rem}
+}
+
+/* 3b ─ Wrapped, 2026 edition: ice blue / periwinkle / coral with neon, narrow slanted caps, contour lines.
+   Built from press descriptions of the 2026 campaign, not from Spotify's own assets. */
+[data-d=w26]{--ice:#bfe9ff;--peri:#8c8cff;--coral:#ff6b5a;--neon:#d4ff3a;
+  .cover{--bg:#121212;--ink:var(--ice);--b:var(--peri)}
+  .skills{--bg:#121212;--ink:var(--ice)}
+  .numbers{--bg:var(--peri);--ink:#121212;--b:var(--ice);--n:#121212}
+  .s:nth-of-type(4){--bg:var(--coral);--ink:#121212;--b:#ffc9c0;--n:#121212}
+  .s:nth-of-type(5){--bg:#121212;--ink:#fff;--b:var(--peri);--n:var(--neon)}
+  .s:nth-of-type(6){--bg:var(--ice);--ink:#121212;--b:var(--peri);--n:#e8402c}
+  .search{--bg:#121212;--ink:#fff;--b:var(--neon)}
+  .s::before{inset:0;width:auto;height:auto;border:0;border-radius:0;
+    background:repeating-radial-gradient(ellipse 75% 95% at var(--cx,80%) var(--cy,115%),transparent 0 2.6rem,var(--b) 2.6rem 2.85rem);
+    mask-image:radial-gradient(ellipse 55% 95% at var(--cx,80%) var(--cy,115%),#000 50%,transparent 100%)}
+  .s::after{display:none}
+  .cover::before{display:block}
+  .work.flip::before{left:0;right:0;--cx:22%}
+  .numbers::before{top:0;right:0;bottom:0;--cx:95%;--cy:-10%}
+  h1,h2,h3,.num{font-stretch:75%;text-transform:uppercase;font-style:italic;letter-spacing:-.015em;line-height:.86}
+  h2{font-size:8.4rem}
+  .cover h1{font-size:24rem;text-shadow:.6rem .6rem 0 var(--coral),1.2rem 1.2rem 0 var(--peri)}
+  h1 small{font-size:7rem}
+  .rows div{background:var(--peri);color:#121212}
+  .rows div:nth-child(2){background:var(--coral);color:#121212}
+  .rows div:nth-child(3){background:var(--ice);color:#121212}
+  .rows div:nth-child(4){background:var(--neon);color:#121212}
+  .rows h3{font-size:5.4rem}
+  .trio .num{font-size:7.4rem}
+  .work h2{font-size:8rem}
+  .hl .num{font-size:12.5rem}
+  .cols h3{font-size:9.5rem}
+  .cols>div+div h3{color:var(--coral)}
 }
 
 /* 4 ─ Aurora glass: dark stage, colour blooms, translucent panels */
