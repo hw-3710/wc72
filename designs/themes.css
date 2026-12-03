@@ -186,13 +186,16 @@ ul,ol{list-style:none}
   .cols li::before{color:var(--b);font-weight:800;width:1.2rem}
 }
 
-/* 3b ─ Wrapped, 2026 edition: black stage, warped iridescent ribbons, narrow slanted caps,
-   one accent per slide (green / coral / periwinkle). Matched by eye to the 2026 campaign screenshots. */
-[data-d=w26]{--peri:#a99bff;--coral:#ff7a66;--green:#4dff88;--ice:#b9e2ff;
-  --stops:#121212 0,#3a22e0 3rem,#a99bff 6rem,#b9e2ff 8rem,#7cffb2 10rem,#16c95a 12rem,#121212 14.5rem,#ff4b2b 15.5rem,#121212 17rem;
-  .s:nth-of-type(n){--bg:#121212;--ink:#fff;--n:var(--green);--b:var(--green)}
-  .s:nth-of-type(4){--n:var(--coral)}
-  .s:nth-of-type(5){--n:var(--peri)}
+/* 3b ─ Wrapped, 2026 edition. Colours sampled from the 2026 share-card templates:
+   #1f1f1f stage, one accent per slide for all text (lavender / lime / salmon), warped iridescent ribbon,
+   wide bold titles; the cover uses the wordmark's narrow slanted caps over the ribbon. */
+[data-d=w26]{--lav:#aba5e5;--lime:#ceed75;--salmon:#ef988a;
+  --stops:#1f1f1f 0,#ff5a55 1.2rem,#5b4dff 3.5rem,#8fb4ff 6rem,#d9fbff 8rem,#7fe8ff 10rem,#3be07a 12rem,#1f1f1f 14.5rem;
+  .s{font-family:InterTight,sans-serif;font-weight:500}
+  .s:nth-of-type(n){--n:var(--lav);--bg:#1f1f1f;--ink:var(--n);--b:var(--n);
+    background:radial-gradient(55rem 32rem at 0 100%,color-mix(in srgb,var(--n) 20%,transparent),transparent 70%),radial-gradient(40rem 30rem at 100% 55%,color-mix(in srgb,var(--n) 10%,transparent),transparent 70%),#1f1f1f}
+  .s:nth-of-type(3n){--n:var(--lime)}
+  .s:nth-of-type(3n+1){--n:var(--salmon)}
   .s::before,.work.flip::before,.numbers::before{display:block;inset:-15%;width:auto;height:auto;border:0;border-radius:0;
     background:repeating-radial-gradient(ellipse 60% 38% at var(--cx,76%) var(--cy,58%),var(--stops));
     filter:url(#warp) blur(.7rem);
@@ -203,22 +206,24 @@ ul,ol{list-style:none}
   .s.cover{--ink:#121212;--stops:#6a4dff 0,#a99bff 4rem,#b9e2ff 8rem,#9dffc4 11rem,#3ee07a 14rem,#b9e2ff 17rem,#6a4dff 20rem}
   .cover::before{--cx:50%;--cy:62%;--mx:200%;--my:200%}
   .cover .hd b{color:#fff}
-  h1,h2,h3,.num{font-stretch:75%;text-transform:uppercase;font-style:italic;letter-spacing:-.015em;line-height:.86}
-  h2{font-size:8.4rem}
+  h1{font-family:Bricolage,sans-serif;font-stretch:75%;text-transform:uppercase;font-style:italic;letter-spacing:-.015em;line-height:.86}
   .cover h1{font-size:24rem;text-shadow:none}
   h1 small{font-size:7rem}
-  .rows div:nth-child(n){background:none;color:#fff;border-top:.08rem solid #fff3}
-  .rows h3{font-size:5.4rem;color:var(--coral)}
-  .rows div:nth-child(2) h3{color:var(--green)}
-  .rows div:nth-child(3) h3{color:var(--peri)}
-  .rows div:nth-child(4) h3{color:var(--ice)}
-  .trio .num{font-size:7.4rem}
-  .work h2{font-size:8rem;color:var(--n)}
-  .hl .num{font-size:12.5rem}
+  h2,h3,.num{font-family:Archivo,sans-serif;font-variation-settings:normal;font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:.98}
+  h2{font-size:5.4rem;margin-bottom:2.4rem}
+  .num{font-weight:900;font-stretch:112%;text-shadow:0 0 3rem color-mix(in srgb,var(--n) 55%,transparent)}
+  .rows div:nth-child(n){background:none;color:inherit;border-top:.08rem solid color-mix(in srgb,var(--n) 35%,transparent)}
+  .rows h3{font-size:3.3rem}
+  .trio .num{font-size:5rem;margin-top:1.2rem}
+  .work h2{font-size:4.7rem}
+  .txt p{font-weight:500}
+  .hl .num{font-size:7.6rem}
+  .hl span+span{font-weight:700;padding-bottom:.6rem}
   .pair{gap:1.4rem}
   .pair .f,.pair .f+.f{transform:none;border-radius:1.4rem}
-  .cols h3{font-size:9.5rem;color:var(--coral)}
-  .cols>div+div h3{color:var(--peri)}
+  .cols h3,.cols>div+div h3{font-size:6.4rem;color:inherit}
+  .cols ol{margin-top:1.6rem}
+  .cols li{border-top-color:color-mix(in srgb,var(--n) 35%,transparent)}
 }
 
 /* 4 ─ Aurora glass: dark stage, colour blooms, translucent panels */
