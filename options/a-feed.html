@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jylian’s Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--w:#fff;--k:#000;--g:#6b6b6b;--r:#ff2a1f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--w);color:var(--k);font:400 17px/1.5 Archivo,system-ui,sans-serif;font-stretch:100%}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:5;background:var(--w);display:flex;flex-wrap:wrap;gap:24px;padding:14px 4vw;font-size:14px;border-bottom:2px solid var(--k)}
+nav a{text-decoration:none}nav a:first-child{font-weight:800;margin-right:auto}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--r);outline-offset:3px}
+.big{font-weight:900;font-stretch:125%;letter-spacing:-.04em;line-height:.85;text-transform:uppercase}
+.hero{padding:6vw 4vw 4vw}
+.hero .big{font-size:clamp(40px,11.6vw,210px)}
+.hero .big span{display:block;font-stretch:62%;font-weight:800;font-size:.38em;letter-spacing:-.01em}
+section{padding:8vw 4vw;border-top:2px solid var(--k)}
+h2{overflow-wrap:anywhere;font-size:clamp(34px,7vw,112px);margin-bottom:5vw}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:4vw}
+.skills h3{font-stretch:62%;font-weight:800;font-size:28px;text-transform:uppercase;margin-bottom:12px}
+.skills li{list-style:none;padding:6px 0;border-top:1px solid #ddd}
+@media(max-width:800px){.skills{grid-template-columns:1fr 1fr}}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip figure{flex:0 0 min(320px,70vw);aspect-ratio:9/16;scroll-snap-align:start;background:#eee}
+.job{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:start}
+.job+.job{margin-top:8vw;padding-top:8vw;border-top:1px solid #ddd}
+.job>div{min-width:0}
+.job h3{overflow-wrap:anywhere;font-size:clamp(34px,6vw,96px);margin-bottom:24px}
+.job p{max-width:52ch;margin-bottom:14px;color:#222}
+.job .hl{font-weight:700}
+.job .hl u{text-decoration-color:var(--r);text-decoration-thickness:3px;text-underline-offset:4px}
+.job .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.job figure{aspect-ratio:9/16;background:#eee}
+@media(max-width:800px){.job{grid-template-columns:1fr}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.cols h3{font-size:clamp(56px,8vw,128px)}
+.cols small{display:block;color:var(--g);margin:6px 0 20px}
+.cols li{list-style:none;padding:10px 0;border-top:1px solid #ddd}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+</style></head><body>
+<nav><a href="#top">Portfolio</a><a href="#skills">Personal Skills</a><a href="#work">Work Experience</a><a href="#projects">Project Portfolio</a></nav>
+<header class="hero" id="top"><h1 class="big"><span>Jylian’s</span>Portfolio</h1></header>
+<section id="skills"><h2 class="big">My Personal Skills</h2><div class="skills">
+<div><h3>Content Writing</h3><ul><li>Social media storytelling/hooks</li><li>Scriptwriting</li><li>Content calendar planning</li></ul></div>
+<div><h3>Production</h3><ul><li>End to end filming</li><li>Video editing</li><li>Creative direction</li><li>Camera hosting</li></ul></div>
+<div><h3>Campaigns</h3><ul><li>Influencer collaborations</li><li>Brand campaigns</li><li>Facebook Business Suite/Meta Ads</li><li>A/B testing</li></ul></div>
+<div><h3>Analytics</h3><ul><li>Tracking reach</li><li>Using AI plugins to generate performance</li><li>Engagement/CTR/CPC</li><li>Content performance</li></ul></div>
+</div></section>
+<section><h2 class="big">Numbers Tell A Story</h2><div class="strip">
+<figure><img src="../assets/mode-device.jpg" alt="TikTok video, 974.7K views"></figure>
+<figure><img src="../assets/then-now.jpg" alt="Then vs Now video, 49.5K views"></figure>
+<figure><img src="../assets/burgerking.jpg" alt="Burger King Singapore video with comments"></figure>
+<figure><img src="../assets/emshape.jpg" alt="Emshape video, 6,702 views"></figure>
+<figure><img src="../assets/mumbojumbo.jpg" alt="Mumbo Jumbo video, 24.7K views"></figure>
+<figure><img src="../assets/grab-travel.jpg" alt="Grab travel video, 34.5K views"></figure>
+</div></section>
+<section id="work">
+<div class="job"><div><h3 class="big">MODE Aesthetics</h3>
+<p>Managed social media content, influencer collaborations and digital marketing campaigns for the aesthetics industry.</p>
+<p>Developed promotional concepts, produced engaging short-form videos and supported Meta Ads campaigns through creative testing and performance analysis.</p>
+<p class="hl">Highlight: Achieved over <u>900K views</u> on a TikTok video.</p></div>
+<div class="pair"><figure><img src="../assets/mode-device-2.jpg" alt="MODE Aesthetics device video" loading="lazy"></figure><figure><img src="../assets/emshape.jpg" alt="Emshape body sculpting video" loading="lazy"></figure></div></div>
+<div class="job"><div><h3 class="big">CINTRA Consultancy</h3>
+<p>Created engaging digital content for brands including Burger King &amp; Mediacorp Wondershop.</p>
+<p>Handled the creative process from conceptualisation and scriptwriting to filming and editing, adapting content to different brand identities and target audiences.</p>
+<p class="hl">Highlight: Produced content achieving <u>over 400K views</u>.</p></div>
+<div class="pair"><figure><img src="../assets/vileda.jpg" alt="Vileda spin mop video" loading="lazy"></figure><figure><img src="../assets/nuggets.jpg" alt="Millennials vs Gen Zs video" loading="lazy"></figure></div></div>
+<div class="job"><div><h3 class="big">Sassy Mama Singapore</h3>
+<p>Produced social media content covering lifestyle, family activities, events and brand collaborations. Managed on-site filming, video editing and storytelling to create engaging content tailored to Singaporean audiences.</p>
+<p class="hl">Highlight: Created <u>multiple videos exceeding 100K views</u>.</p></div>
+<div class="pair"><figure><img src="../assets/mumbojumbo.jpg" alt="Mumbo Jumbo video" loading="lazy"></figure><figure><img src="../assets/grab-travel.jpg" alt="Grab travel video" loading="lazy"></figure></div></div>
+</section>
+<section id="projects"><h2 class="big">Search &amp; Enquire</h2><div class="cols">
+<div><h3 class="big">SEO</h3><small>Organic</small><ul><li>Audit current Google search visibility</li><li>Optimise website content for search</li><li>Identify relevant search keywords</li><li>Publish useful, medically reviewed content</li></ul></div>
+<div><h3 class="big">SEM</h3><small>Paid</small><ul><li>Review search intent and keyword relevance</li><li>Optimise ad copy and landing pages</li><li>Track qualified enquiries and conversions</li><li>Adjust campaigns based on performance</li><li>Scale ad spend based on results</li></ul></div>
+</div></section>
+</body></html>
