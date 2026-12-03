@@ -186,37 +186,39 @@ ul,ol{list-style:none}
   .cols li::before{color:var(--b);font-weight:800;width:1.2rem}
 }
 
-/* 3b ─ Wrapped, 2026 edition: ice blue / periwinkle / coral with neon, narrow slanted caps, contour lines.
-   Built from press descriptions of the 2026 campaign, not from Spotify's own assets. */
-[data-d=w26]{--ice:#bfe9ff;--peri:#8c8cff;--coral:#ff6b5a;--neon:#d4ff3a;
-  .cover{--bg:#121212;--ink:var(--ice);--b:var(--peri)}
-  .skills{--bg:#121212;--ink:var(--ice)}
-  .numbers{--bg:var(--peri);--ink:#121212;--b:var(--ice);--n:#121212}
-  .s:nth-of-type(4){--bg:var(--coral);--ink:#121212;--b:#ffc9c0;--n:#121212}
-  .s:nth-of-type(5){--bg:#121212;--ink:#fff;--b:var(--peri);--n:var(--neon)}
-  .s:nth-of-type(6){--bg:var(--ice);--ink:#121212;--b:var(--peri);--n:#e8402c}
-  .search{--bg:#121212;--ink:#fff;--b:var(--neon)}
-  .s::before{inset:0;width:auto;height:auto;border:0;border-radius:0;
-    background:repeating-radial-gradient(ellipse 75% 95% at var(--cx,80%) var(--cy,115%),transparent 0 2.6rem,var(--b) 2.6rem 2.85rem);
-    mask-image:radial-gradient(ellipse 55% 95% at var(--cx,80%) var(--cy,115%),#000 50%,transparent 100%)}
+/* 3b ─ Wrapped, 2026 edition: black stage, warped iridescent ribbons, narrow slanted caps,
+   one accent per slide (green / coral / periwinkle). Matched by eye to the 2026 campaign screenshots. */
+[data-d=w26]{--peri:#a99bff;--coral:#ff7a66;--green:#4dff88;--ice:#b9e2ff;
+  --stops:#121212 0,#3a22e0 3rem,#a99bff 6rem,#b9e2ff 8rem,#7cffb2 10rem,#16c95a 12rem,#121212 14.5rem,#ff4b2b 15.5rem,#121212 17rem;
+  .s:nth-of-type(n){--bg:#121212;--ink:#fff;--n:var(--green);--b:var(--green)}
+  .s:nth-of-type(4){--n:var(--coral)}
+  .s:nth-of-type(5){--n:var(--peri)}
+  .s::before,.work.flip::before,.numbers::before{display:block;inset:-15%;width:auto;height:auto;border:0;border-radius:0;
+    background:repeating-radial-gradient(ellipse 60% 38% at var(--cx,76%) var(--cy,58%),var(--stops));
+    filter:url(#warp) blur(.7rem);
+    mask-image:radial-gradient(ellipse var(--mx,32%) var(--my,52%) at var(--cx,76%) var(--cy,58%),#000 45%,transparent 100%)}
   .s::after{display:none}
-  .cover::before{display:block}
-  .work.flip::before{left:0;right:0;--cx:22%}
-  .numbers::before{top:0;right:0;bottom:0;--cx:95%;--cy:-10%}
+  .work.flip::before{--cx:28%}
+  .numbers::before,.skills::before,.search::before{--cx:90%;--cy:14%;--mx:26%;--my:30%}
+  .s.cover{--ink:#121212;--stops:#6a4dff 0,#a99bff 4rem,#b9e2ff 8rem,#9dffc4 11rem,#3ee07a 14rem,#b9e2ff 17rem,#6a4dff 20rem}
+  .cover::before{--cx:50%;--cy:62%;--mx:200%;--my:200%}
+  .cover .hd b{color:#fff}
   h1,h2,h3,.num{font-stretch:75%;text-transform:uppercase;font-style:italic;letter-spacing:-.015em;line-height:.86}
   h2{font-size:8.4rem}
-  .cover h1{font-size:24rem;text-shadow:.6rem .6rem 0 var(--coral),1.2rem 1.2rem 0 var(--peri)}
+  .cover h1{font-size:24rem;text-shadow:none}
   h1 small{font-size:7rem}
-  .rows div{background:var(--peri);color:#121212}
-  .rows div:nth-child(2){background:var(--coral);color:#121212}
-  .rows div:nth-child(3){background:var(--ice);color:#121212}
-  .rows div:nth-child(4){background:var(--neon);color:#121212}
-  .rows h3{font-size:5.4rem}
+  .rows div:nth-child(n){background:none;color:#fff;border-top:.08rem solid #fff3}
+  .rows h3{font-size:5.4rem;color:var(--coral)}
+  .rows div:nth-child(2) h3{color:var(--green)}
+  .rows div:nth-child(3) h3{color:var(--peri)}
+  .rows div:nth-child(4) h3{color:var(--ice)}
   .trio .num{font-size:7.4rem}
-  .work h2{font-size:8rem}
+  .work h2{font-size:8rem;color:var(--n)}
   .hl .num{font-size:12.5rem}
-  .cols h3{font-size:9.5rem}
-  .cols>div+div h3{color:var(--coral)}
+  .pair{gap:1.4rem}
+  .pair .f,.pair .f+.f{transform:none;border-radius:1.4rem}
+  .cols h3{font-size:9.5rem;color:var(--coral)}
+  .cols>div+div h3{color:var(--peri)}
 }
 
 /* 4 ─ Aurora glass: dark stage, colour blooms, translucent panels */
