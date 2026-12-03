@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jylian Khoo — Cover story</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&family=Archivo+Narrow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0d0d0d;--paper:#f6f5f2;--red:#d7091b;--mut:#6d6a66;--line:#d9d6d0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--k);font:400 18px/1.6 "Archivo Narrow",system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.bod{font-family:"Bodoni Moda",Didot,serif;font-variation-settings:"opsz" 96;letter-spacing:-.02em;line-height:.9}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;padding:16px 4vw;font-size:14px;font-weight:500;border-bottom:1px solid var(--k)}
+nav a{text-decoration:none}nav a:first-child{margin-right:auto;font-weight:700}
+/* cover: masthead over a three-frame image field, cover lines are her results */
+.cover{position:relative;min-height:calc(100svh - 52px);display:grid;grid-template-columns:repeat(3,1fr);background:var(--k);overflow:hidden}
+.cover figure{position:relative;overflow:hidden}
+.mast{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:3vh 4vw 5vh;color:#fff;background:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,.35) 30%,transparent 45%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.92))}
+.mast h1{background:var(--k);margin:-3vh -4vw 0;padding:2vh 4vw 3vh;font-weight:900;font-size:clamp(64px,11.5vw,210px);text-align:center;line-height:.8}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw}
+.lines p{border-top:3px solid var(--red);padding-top:12px;font-size:clamp(15px,1.3vw,19px);max-width:30ch}
+.lines b{display:block;font-size:clamp(44px,5vw,84px);font-weight:700;line-height:1;letter-spacing:-.02em}
+@media(max-width:760px){.cover{grid-template-columns:1fr 1fr}.cover figure:nth-child(3){display:none}.lines{grid-template-columns:1fr}.lines p:nth-child(n+2){display:none}}
+/* features: each role is a spread */
+.feat{display:grid;grid-template-columns:1fr 1fr;min-height:90vh;border-bottom:1px solid var(--k)}
+.feat:nth-of-type(even) .img{order:2}
+.feat .img{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--k)}
+.feat .copy{padding:clamp(40px,6vw,96px) clamp(24px,5vw,80px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.kick{color:var(--red);font-weight:700;font-size:15px;margin-bottom:14px}
+.feat h2{font-weight:800;font-size:clamp(52px,6vw,100px);margin-bottom:32px}
+.feat p{max-width:46ch;margin-bottom:14px}
+.feat .kick+h2+p::first-letter{font-family:"Bodoni Moda",serif;font-weight:700;float:left;font-size:4.2em;line-height:.8;padding:6px 10px 0 0}
+.pull{margin-top:28px;padding-top:20px;border-top:1px solid var(--k);font-family:"Bodoni Moda",serif;font-style:italic;font-size:clamp(26px,2.6vw,38px);line-height:1.15}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat:nth-of-type(even) .img{order:0}.feat .img{aspect-ratio:9/8}}
+.sec{padding:clamp(64px,9vw,120px) 4vw;border-bottom:1px solid var(--k)}
+.sec>h2{font-weight:800;font-size:clamp(52px,8vw,130px);margin-bottom:clamp(32px,4vw,56px)}
+.contents{display:grid;grid-template-columns:repeat(4,1fr)}
+.contents div{padding:0 24px;border-left:1px solid var(--line)}.contents div:first-child{padding-left:0;border:0}
+.contents h3{font-family:"Bodoni Moda",serif;font-size:30px;font-weight:700;margin-bottom:12px}
+.contents li{list-style:none;padding:4px 0}
+@media(max-width:860px){.contents{grid-template-columns:1fr 1fr;gap:28px 0}.contents div{border:0;padding:0 16px 0 0}}
+.se{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.se h3{font-weight:900;font-size:clamp(90px,12vw,190px)}
+.se h3 span{font-family:"Archivo Narrow",sans-serif;font-size:18px;font-weight:700;color:var(--red);letter-spacing:0;vertical-align:top;margin-left:10px}
+.se ol{margin-top:18px;padding-left:1.4em}.se li{padding:8px 0 8px 6px;border-top:1px solid var(--line)}
+@media(max-width:700px){.se{grid-template-columns:1fr}}
+footer{padding:28px 4vw;font-size:14px;display:flex;justify-content:space-between}
+</style></head><body>
+<nav><a href="#top">Jylian Khoo</a><a href="#work">Work Experience</a><a href="#skills">Personal Skills</a><a href="#projects">Project Portfolio</a></nav>
+<header class="cover" id="top">
+ <figure><img src="../assets/then-now.jpg" alt="Then vs Now video, 49.5K views"></figure>
+ <figure><img src="../assets/mode-device.jpg" alt="MODE Aesthetics video, 974.7K views"></figure>
+ <figure><img src="../assets/burgerking.jpg" alt="Burger King Singapore video with comments"></figure>
+ <div class="mast"><h1 class="bod">Jylian Khoo</h1>
+  <div class="lines">
+   <p><b>900K+</b>views on a TikTok video for MODE Aesthetics</p>
+   <p><b>400K+</b>views on content for Burger King and Mediacorp Wondershop via CINTRA</p>
+   <p><b>100K+</b>views on multiple videos for Sassy Mama Singapore</p>
+  </div></div>
+</header>
+<main id="work">
+<article class="feat"><div class="img"><figure><img src="../assets/mode-device-2.jpg" alt="MODE Aesthetics device video" loading="lazy"></figure><figure><img src="../assets/emshape.jpg" alt="Emshape video" loading="lazy"></figure></div>
+ <div class="copy"><p class="kick">Aesthetics</p><h2 class="bod">MODE Aesthetics</h2>
+ <p>Managed social media content, influencer collaborations and digital marketing campaigns for the aesthetics industry.</p>
+ <p>Developed promotional concepts, produced short-form videos and supported Meta Ads campaigns through creative testing and performance analysis.</p>
+ <p class="pull">Over 900K views on a TikTok video.</p></div></article>
+<article class="feat"><div class="img"><figure><img src="../assets/vileda.jpg" alt="Vileda spin mop video" loading="lazy"></figure><figure><img src="../assets/nuggets.jpg" alt="Burger King Millennials vs Gen Zs video" loading="lazy"></figure></div>
+ <div class="copy"><p class="kick">Agency</p><h2 class="bod">CINTRA Consultancy</h2>
+ <p>Created digital content for brands including Burger King and Mediacorp Wondershop.</p>
+ <p>Handled the creative process from conceptualisation and scriptwriting to filming and editing, adapting content to different brand identities and audiences.</p>
+ <p class="pull">Content achieving over 400K views.</p></div></article>
+<article class="feat"><div class="img"><figure><img src="../assets/mumbojumbo.jpg" alt="Mumbo Jumbo video" loading="lazy"></figure><figure><img src="../assets/grab-travel.jpg" alt="Grab travel video" loading="lazy"></figure></div>
+ <div class="copy"><p class="kick">Lifestyle media</p><h2 class="bod">Sassy Mama Singapore</h2>
+ <p>Produced social media content covering lifestyle, family activities, events and brand collaborations.</p>
+ <p>Managed on-site filming, video editing and storytelling tailored to Singaporean audiences.</p>
+ <p class="pull">Multiple videos exceeding 100K views.</p></div></article>
+</main>
+<section class="sec" id="skills"><h2 class="bod">Personal skills</h2><div class="contents">
+<div><h3>Content writing</h3><ul><li>Social media storytelling and hooks</li><li>Scriptwriting</li><li>Content calendar planning</li></ul></div>
+<div><h3>Production</h3><ul><li>End-to-end filming</li><li>Video editing</li><li>Creative direction</li><li>On-camera hosting</li></ul></div>
+<div><h3>Campaigns</h3><ul><li>Influencer collaborations</li><li>Brand campaigns</li><li>Meta Business Suite and Meta Ads</li><li>A/B testing</li></ul></div>
+<div><h3>Analytics</h3><ul><li>Reach tracking</li><li>AI-assisted performance reporting</li><li>Engagement, CTR and CPC</li><li>Content performance</li></ul></div>
+</div></section>
+<section class="sec" id="projects"><h2 class="bod">Search &amp; Enquire</h2><div class="se">
+<div><h3 class="bod">SEO<span>Organic</span></h3><ol><li>Audit current Google search visibility</li><li>Identify relevant search keywords</li><li>Optimise website content for search</li><li>Publish useful, medically reviewed content</li></ol></div>
+<div><h3 class="bod">SEM<span>Paid</span></h3><ol><li>Review search intent and keyword relevance</li><li>Optimise ad copy and landing pages</li><li>Track qualified enquiries and conversions</li><li>Adjust campaigns based on performance</li><li>Scale ad spend based on results</li></ol></div>
+</div></section>
+<footer><span>Jylian Khoo</span><a href="#top">Back to top</a></footer>
+<script src="../assets/gsap.min.js"></script>
+<script>
+gsap.matchMedia().add("(prefers-reduced-motion:no-preference)",()=>{
+ gsap.timeline({defaults:{ease:"expo.out"}})
+  .from('.cover figure',{clipPath:'inset(100% 0 0 0)',duration:1.2,stagger:.12})
+  .from('.mast h1',{yPercent:40,opacity:0,duration:1.1},'-=.7')
+  .from('.lines p',{y:24,opacity:0,duration:.8,stagger:.1},'-=.6');
+});
+</script>
+</body></html>
